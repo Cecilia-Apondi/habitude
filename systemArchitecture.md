@@ -62,4 +62,13 @@ users/{userId}
 entries/{entryId}
 patterns/{patternId}
 
+Data Model (Simplified):
+```json
+{
+  "timestamp": "...",
+  "habitType": "mindless scrolling",
+  "emotion": "anxious",
+  "contextNotes": "late night, couldn't sleep"
+}
+
 
